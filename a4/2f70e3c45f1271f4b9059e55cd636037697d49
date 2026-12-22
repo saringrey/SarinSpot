@@ -1,0 +1,79 @@
+.gitignore
+  s_36acc4f333bb42::t_4a6c6631ebc313 1-3
+README.md
+  s_36acc4f333bb42::t_57f9671339cdca 1-24
+app/.gitignore
+  s_36acc4f333bb42::t_a6893ef46e143b 1-3
+app/README.md
+  s_36acc4f333bb42::t_dc999078b75339 1-29
+app/manifest.json
+  s_36acc4f333bb42::t_25f6ac3a2a71df 1-7
+app/package-lock.json
+  s_36acc4f333bb42::t_6983cc9fa380b1 1-570
+app/package.json
+  s_36acc4f333bb42::t_fb67196e6b766f 1-20
+app/scripts/build.mjs
+  s_36acc4f333bb42::t_88492b63e228c5 1-29
+app/scripts/dev-push.mjs
+  s_36acc4f333bb42::t_faca46350ecc06 1-24
+app/scripts/install.mjs
+  s_36acc4f333bb42::t_4c97c842d3c89f 1-24
+app/src/audio.js
+  s_36acc4f333bb42::t_78938523cddcfb 1-105
+app/src/components/Inspector.jsx
+  s_36acc4f333bb42::t_1c35e062809671 1-213
+app/src/components/Library.jsx
+  s_36acc4f333bb42::t_b8a9d79f370b3a 1-90
+app/src/components/NowPlaying.jsx
+  s_36acc4f333bb42::t_94eb53667e6a3c 1-31
+app/src/components/PresetEditor.jsx
+  s_36acc4f333bb42::t_1975f0fdb8d34a 1-117
+app/src/components/Stage.jsx
+  s_36acc4f333bb42::t_bce752e360d08f 1-53
+app/src/components/Transport.jsx
+  s_36acc4f333bb42::t_3cf8d80e256ede 1-79
+app/src/components/controls.jsx
+  s_36acc4f333bb42::t_13492791a49ffc 1-163
+app/src/engine.js
+  s_36acc4f333bb42::t_f10f0e7f942ca5 1-151
+app/src/index.jsx
+  s_36acc4f333bb42::t_17b67c894efd72 1-201
+app/src/presets.js
+  s_36acc4f333bb42::t_86c9a8f3117531 1-38
+app/src/react-shim.js
+  s_36acc4f333bb42::t_ba35f6b4d3ace8 1-2
+app/src/spotify.js
+  s_36acc4f333bb42::t_818db46a87031b 1-93
+app/src/store.js
+  s_36acc4f333bb42::t_59ebacbd7a378e 1-117
+app/src/styles.css
+  s_36acc4f333bb42::t_0e57a9d781d6e5 1-316
+theme/README.md
+  s_36acc4f333bb42::t_7874ad8864eab3 1-29
+theme/SarinSpot/color.ini
+  s_36acc4f333bb42::t_38c8238801c2bf 1-40
+theme/SarinSpot/theme.js
+  s_36acc4f333bb42::t_69bfb9874adc32 1-1062
+theme/SarinSpot/user.css
+  s_36acc4f333bb42::t_477f8db4e3f6f3 1-1244
+theme/dev-push.mjs
+  s_36acc4f333bb42::t_2641773a4fe8dd 1-19
+theme/install.sh
+  s_36acc4f333bb42::t_5da0fb86b475e2 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a42f70e3c45f1271f4b9059e55cd636037697d49",
+  "prompts": {},
+  "sessions": {
+    "s_36acc4f333bb42": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b8d872f6-fd85-45b8-bf0d-5b9dc13f48e4",
+        "model": "unknown"
+      },
+      "human_author": "grey <grey@sarin-2.local>"
+    }
+  }
+}
