@@ -1,0 +1,7 @@
+{
+  "name": "sarinspotify",
+  "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"><path d=\"M3 12c2.2-5 4.4-5 6.6 0s4.4 5 6.6 0 2.9-3.3 4.8-1.6\"/><circle cx=\"12\" cy=\"12\" r=\"9.6\" stroke-dasharray=\"1.5 2.6\"/></svg>",
+  "active-icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\"><path d=\"M3 12c2.2-5 4.4-5 6.6 0s4.4 5 6.6 0 2.9-3.3 4.8-1.6\"/><circle cx=\"12\" cy=\"12\" r=\"9.6\" stroke-width=\"2\" stroke-dasharray=\"1.5 2.6\"/></svg>",
+  "subfiles": [],
+  "subfiles_extension": []
+}
